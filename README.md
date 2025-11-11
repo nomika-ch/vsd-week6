@@ -24,6 +24,7 @@ Contents of Week6
          -    Steps to characterize synthesis results
 
 **Sky130 Day2 - Good floorplan vs bad floorplan and introduction to library cells**
+
     -    Chip Floor planning considerations
         -    Utilization factor and aspect ratio
         -    Concept of pre placed cells
@@ -33,22 +34,26 @@ Contents of Week6
         -    Steps to run floorplan using OpenLANE
         -    Review floorplan files and steps to view floorplan
         -    Review floorplan layout in Magic
+        
     -    Library Binding and Placement
           -    Netlist binding and initial place design
           -    Optimizez placement using estimated wire-length and capacitance
           -    Final placement optimization
           -    Need for libraries and characterization
           -    Congestion aware placement using RePIAce
+          
     -    Cell design and characterization flows
           -    Inputs for cell design flow
           -    Circuit design step
           -    Layout design step
           -    Typical characterization flow
+          
     -    General timing characterization parameters
           -    Timing threshold definitions
           -    Propagation delay and transition time
           
 **Sky130 Day3 - Design library cell using Magic Layout and ngspice characterization**
+
     -    Labs for CMOS inverter ngspice simulations
           -    IO placer revision
           -    SPICE deck creation for CMOS inverter
@@ -56,6 +61,7 @@ Contents of Week6
           -    Switching Threshold Vm
           -    Static and dynamic simulation of CMOS inverter
           -    Lab steps to git clone vsdstdcelldesign
+          
     -    Inception of layout- CMOS fabrication process
           -    Create Active regions
           -    Formation of N-well and P-well
@@ -66,6 +72,7 @@ Contents of Week6
           -    Higher level metal formation
           -    Lab introduction to Sky130 basic layers layout and LEF using inverter
           -    Lab steps to create std cell layout and extract spice netlist
+          
     -    Sky130 Tech File Labs
           -    Lab steps to create final SPICE deck using Sky130 tech
           -    Lab steps to characterize inverter using sky130 model files
@@ -78,6 +85,7 @@ Contents of Week6
           -    Lab challenge to find missing or incorrect rules and fix them
 
   **Sky130 Day4 - Prelayout timing analysis and importance of good clock tree**
+  
       -    Timing modelling using delay tables
           -    Lab steps to convert grid info to track info
           -    Lab steps to convert magic layout to std cell LEF
@@ -86,17 +94,20 @@ Contents of Week6
           -    Delay table usage Part 1
           -    Delay table usage Part 2
           -    Lab steps to configure synthesis setting to fix slack and include vsdinv
+          
       -    Timing analysis with ideal clocks using openSTA
           -    Setup timing analysis and introduction to flip flop setup time
           -    Introduction to clock jitter and uncertainty
           -    Lab steps to configure OpenSTA for post-synth timing analysis
           -    Lab steps to optimize synthesis to reduce setup violation
           -    Lab steps to do basic timing ECO
+          
       -    Clock tree synthesis TritonCTS and signal integrity
           -    Clock tree routing and buffering using H-tree algorithm
           -    Crosstalk and clock net shielding
           -    Lab steps to run CTS using TritonCTS
           -    Lab steps to verify CTS runs
+          
       -    Timing analysis with real clocks using openSTA
           -    Setup timing analysis using real clocks
           -    Hold timing analysis using real clocks
@@ -105,14 +116,17 @@ Contents of Week6
           -    Lab steps to observe impact of bigger CTS buffers on setup and hold timing
 
 **Sky130 Day5 - Final steps for RTL2GDS using tritonRoute and OpenSTA**
+
       -    Routing and design rule check(DRC)
           -    Introduction to Maze Routing - Lee's algorithm
           -    Lee's Algorithm conclusion
           -    Design Rule Check
+          
       -    Power Distribution Network and routing
           -    Labs steps to build power distribution network
           -    Lab steps from power straps to std cell power
           -    Basics of global and detail routing and configure TritonRoute
+          
       -    TritonRoute Features
           -    TritonRoute feature 1 - Honors pre-processed route guides
           -    TritonRoute Feature2 and 3 - Inter-guide connectivity and intra- & inter-layer routing
